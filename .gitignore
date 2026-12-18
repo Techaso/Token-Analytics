@@ -1,0 +1,19 @@
+# Generated report snapshots (contain local session titles and usage history)
+reports/
+
+# Auto-fetched official pricing cache and local overrides (keep *.example.json tracked)
+pricing.json
+pricing.overrides.json
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS metadata
+.DS_Store

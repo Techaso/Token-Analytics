@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to pricing.json and fill in USD rates per 1,000,000 tokens for models you want estimated costs for. Keys match exact model names or longest prefix.",
+  "example-model": {
+    "input_per_1m": 1.25,
+    "cached_input_per_1m": 0.125,
+    "cache_write_per_1m": 0.0,
+    "output_per_1m": 5.0
+  }
+}

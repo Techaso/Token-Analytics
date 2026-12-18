@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to pricing.overrides.json to override specific model rates or add custom aliases without being overwritten when pricing.json auto-refreshes.",
+  "codex-auto-review": {
+    "input_per_1m": 0.0,
+    "cached_input_per_1m": 0.0,
+    "cache_write_per_1m": 0.0,
+    "output_per_1m": 0.0
+  }
+}
